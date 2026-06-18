@@ -1,28 +1,18 @@
-<h1 align="center">🎮 Multi Logger (Beta) 🎮</h1>
-<h3 align="center">Logs Discord Token, System specifiation, IP/MAC Adress and more</h3>
+# Multi Logger Discord
 
+Status: archived and neutralized.
 
-## Future plans:
-- Better settings
-- keylogger
-- Steam Stealer
-- ~~Logging Browser History and Passwords~~
-- Record Video or Take Screenshot
-- Detailed Specs
-- reverse shell
+This repository previously contained credential and system-data collection behavior. That code has been removed and should not be restored.
 
-/ You can recommend what to add in Issuses! \
+## Replacement Direction
 
+Use this repo name only as an archive pointer. Defensive replacements should live in new projects with clear scope, such as:
 
-## Usage:
-1. Set webhook url in script
-2. Install requirements `pip install -r requirements.txt`
-3. Compile it using pyinstaller: `pyinstaller --onefile -w {file name/file path}`
-4. Done
+- local log analysis with synthetic fixtures
+- secret-leak detection for files you own
+- incident-response checklists
+- dependency and configuration auditing
 
-## Showcase (old):
-![Showcase](https://like-blaze-said.i-really-dont-want-to.live/5etZpo_r5.png)
+## Safety Policy
 
-`note: I AM NOT RESPONSIBLE FOR WHAT YOU USE THIS PROGRAM FOR.`
-
-`WARN: This one is for educational purposes only!`
+No token collection, browser-cookie access, stealth persistence, webhook exfiltration, or credential capture belongs in this repository.
